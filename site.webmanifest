@@ -1,0 +1,17 @@
+{
+  "name": "Salvation Security Service Company",
+  "short_name": "Salvation Security",
+  "description": "Professional security services across the Kurdistan Region of Iraq.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f1e8",
+  "theme_color": "#111416",
+  "icons": [
+    {
+      "src": "assets/brand/logo-sm.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
